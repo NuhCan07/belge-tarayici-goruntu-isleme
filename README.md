@@ -9,7 +9,7 @@ Telefonla çekilen bir defter sayfası veya belge fotoğrafını, derste işlene
 | Bölüm | İçerik | Durum |
 |---|---|---|
 | `01_temel_islemler.ipynb` | Görüntü okuma, boyut bilgisi, renk uzayları, gri ton, çevirme (flip), döndürme, boyutlandırma (resize), kırpma (crop) | ✅ |
-| `02_esikleme_ve_clahe.ipynb` | Binary, Binary_INV, Trunc, ToZero, Otsu, Triangle, Adaptive Mean ve Gaussian eşikleme; CLAHE ile kontrast iyileştirme | ⏳ |
+| `02_esikleme_ve_clahe.ipynb` | Binary, Binary_INV, Trunc, ToZero, Otsu, Triangle, Adaptive Mean ve Gaussian eşikleme; CLAHE ile kontrast iyileştirme | ✅ |
 | `03_morfoloji_ve_pipeline.ipynb` | Erosion, Dilation, Opening, Closing ile leke temizliği; uçtan uca tarama | ⏳ |
 | `belge_tarayici.py` | Tüm adımların tek fonksiyonda birleştiği tarama modülü | ⏳ |
 
